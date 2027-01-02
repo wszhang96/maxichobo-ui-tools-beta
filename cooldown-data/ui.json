@@ -1,0 +1,55 @@
+{
+ "build": "12.1.7.71263",
+ "iconColumns": 8,
+ "iconSize": 48,
+ "spells": [
+  {
+   "spellId": 5487,
+   "icon": 0
+  },
+  {
+   "spellId": 768,
+   "icon": 1
+  },
+  {
+   "spellId": 783,
+   "icon": 2
+  },
+  {
+   "spellId": 24858,
+   "icon": 3
+  },
+  {
+   "spellId": 210053,
+   "icon": 4
+  },
+  {
+   "spellId": 1822,
+   "icon": 5
+  },
+  {
+   "spellId": 1079,
+   "icon": 6
+  },
+  {
+   "spellId": 8921,
+   "icon": 7
+  },
+  {
+   "spellId": 93402,
+   "icon": 8
+  },
+  {
+   "spellId": 48181,
+   "icon": 9
+  },
+  {
+   "spellId": 1680,
+   "icon": 10
+  },
+  {
+   "spellId": 49998,
+   "icon": 11
+  }
+ ]
+}

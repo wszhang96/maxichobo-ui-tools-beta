@@ -1,0 +1,1 @@
+var e=new URL(`liblua5.1-CebA1NeM.wasm`,import.meta.url).href;export{e as t};

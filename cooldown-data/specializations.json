@@ -1,0 +1,972 @@
+{
+ "build": "12.1.7.71263",
+ "classes": [
+  {
+   "id": 1,
+   "token": "WARRIOR",
+   "name": {
+    "enUS": "Warrior",
+    "deDE": "Krieger",
+    "esES": "Guerrero",
+    "esMX": "Guerrero",
+    "frFR": "Guerrier",
+    "itIT": "Guerriero",
+    "koKR": "전사",
+    "ptBR": "Guerreiro",
+    "ruRU": "Воин",
+    "zhCN": "战士",
+    "zhTW": "戰士"
+   },
+   "specializations": [
+    {
+     "id": 71,
+     "index": 1,
+     "name": {
+      "enUS": "Arms",
+      "deDE": "Waffen",
+      "esES": "Armas",
+      "esMX": "Armas",
+      "frFR": "Armes",
+      "itIT": "Armi",
+      "koKR": "무기",
+      "ptBR": "Armas",
+      "ruRU": "Оружие",
+      "zhCN": "武器",
+      "zhTW": "武器"
+     },
+     "role": 2
+    },
+    {
+     "id": 72,
+     "index": 2,
+     "name": {
+      "enUS": "Fury",
+      "deDE": "Furor",
+      "esES": "Furia",
+      "esMX": "Furia",
+      "frFR": "Fureur",
+      "itIT": "Furia",
+      "koKR": "분노",
+      "ptBR": "Fúria",
+      "ruRU": "Неистовство",
+      "zhCN": "狂怒",
+      "zhTW": "狂怒"
+     },
+     "role": 2
+    },
+    {
+     "id": 73,
+     "index": 3,
+     "name": {
+      "enUS": "Protection",
+      "deDE": "Schutz",
+      "esES": "Protección",
+      "esMX": "Protección",
+      "frFR": "Protection",
+      "itIT": "Protezione",
+      "koKR": "방어",
+      "ptBR": "Proteção",
+      "ruRU": "Защита",
+      "zhCN": "防护",
+      "zhTW": "防護"
+     },
+     "role": 0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "token": "PALADIN",
+   "name": {
+    "enUS": "Paladin",
+    "deDE": "Paladin",
+    "esES": "Paladín",
+    "esMX": "Paladín",
+    "frFR": "Paladin",
+    "itIT": "Paladino",
+    "koKR": "성기사",
+    "ptBR": "Paladino",
+    "ruRU": "Паладин",
+    "zhCN": "圣骑士",
+    "zhTW": "聖騎士"
+   },
+   "specializations": [
+    {
+     "id": 65,
+     "index": 1,
+     "name": {
+      "enUS": "Holy",
+      "deDE": "Heilig",
+      "esES": "Sagrado",
+      "esMX": "Sagrado",
+      "frFR": "Sacré",
+      "itIT": "Sacro",
+      "koKR": "신성",
+      "ptBR": "Sagrado",
+      "ruRU": "Свет",
+      "zhCN": "神圣",
+      "zhTW": "神聖"
+     },
+     "role": 1
+    },
+    {
+     "id": 66,
+     "index": 2,
+     "name": {
+      "enUS": "Protection",
+      "deDE": "Schutz",
+      "esES": "Protección",
+      "esMX": "Protección",
+      "frFR": "Protection",
+      "itIT": "Protezione",
+      "koKR": "보호",
+      "ptBR": "Proteção",
+      "ruRU": "Защита",
+      "zhCN": "防护",
+      "zhTW": "防護"
+     },
+     "role": 0
+    },
+    {
+     "id": 70,
+     "index": 3,
+     "name": {
+      "enUS": "Retribution",
+      "deDE": "Vergeltung",
+      "esES": "Reprensión",
+      "esMX": "Reprensión",
+      "frFR": "Vindicte",
+      "itIT": "Castigo",
+      "koKR": "징벌",
+      "ptBR": "Retribuição",
+      "ruRU": "Воздаяние",
+      "zhCN": "惩戒",
+      "zhTW": "懲戒"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "token": "HUNTER",
+   "name": {
+    "enUS": "Hunter",
+    "deDE": "Jäger",
+    "esES": "Cazador",
+    "esMX": "Cazador",
+    "frFR": "Chasseur",
+    "itIT": "Cacciatore",
+    "koKR": "사냥꾼",
+    "ptBR": "Caçador",
+    "ruRU": "Охотник",
+    "zhCN": "猎人",
+    "zhTW": "獵人"
+   },
+   "specializations": [
+    {
+     "id": 253,
+     "index": 1,
+     "name": {
+      "enUS": "Beast Mastery",
+      "deDE": "Tierherrschaft",
+      "esES": "Bestias",
+      "esMX": "Bestias",
+      "frFR": "Maîtrise des bêtes",
+      "itIT": "Affinità Animale",
+      "koKR": "야수",
+      "ptBR": "Domínio das Feras",
+      "ruRU": "Повелитель зверей",
+      "zhCN": "野兽控制",
+      "zhTW": "野獸控制"
+     },
+     "role": 2
+    },
+    {
+     "id": 254,
+     "index": 2,
+     "name": {
+      "enUS": "Marksmanship",
+      "deDE": "Treffsicherheit",
+      "esES": "Puntería",
+      "esMX": "Puntería",
+      "frFR": "Précision",
+      "itIT": "Precisione di Tiro",
+      "koKR": "사격",
+      "ptBR": "Precisão",
+      "ruRU": "Стрельба",
+      "zhCN": "射击",
+      "zhTW": "射擊"
+     },
+     "role": 2
+    },
+    {
+     "id": 255,
+     "index": 3,
+     "name": {
+      "enUS": "Survival",
+      "deDE": "Überleben",
+      "esES": "Supervivencia",
+      "esMX": "Supervivencia",
+      "frFR": "Survie",
+      "itIT": "Sopravvivenza",
+      "koKR": "생존",
+      "ptBR": "Sobrevivência",
+      "ruRU": "Выживание",
+      "zhCN": "生存",
+      "zhTW": "生存"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "token": "ROGUE",
+   "name": {
+    "enUS": "Rogue",
+    "deDE": "Schurke",
+    "esES": "Pícaro",
+    "esMX": "Pícaro",
+    "frFR": "Voleur",
+    "itIT": "Ladro",
+    "koKR": "도적",
+    "ptBR": "Ladino",
+    "ruRU": "Разбойник",
+    "zhCN": "潜行者",
+    "zhTW": "盜賊"
+   },
+   "specializations": [
+    {
+     "id": 259,
+     "index": 1,
+     "name": {
+      "enUS": "Assassination",
+      "deDE": "Meucheln",
+      "esES": "Asesinato",
+      "esMX": "Asesinato",
+      "frFR": "Assassinat",
+      "itIT": "Assassinio",
+      "koKR": "암살",
+      "ptBR": "Assassinato",
+      "ruRU": "Ликвидация",
+      "zhCN": "奇袭",
+      "zhTW": "刺殺"
+     },
+     "role": 2
+    },
+    {
+     "id": 260,
+     "index": 2,
+     "name": {
+      "enUS": "Outlaw",
+      "deDE": "Gesetzlosigkeit",
+      "esES": "Forajido",
+      "esMX": "Forajido",
+      "frFR": "Hors-la-loi",
+      "itIT": "Fuorilegge",
+      "koKR": "무법",
+      "ptBR": "Fora da Lei",
+      "ruRU": "Головорез",
+      "zhCN": "狂徒",
+      "zhTW": "暴徒"
+     },
+     "role": 2
+    },
+    {
+     "id": 261,
+     "index": 3,
+     "name": {
+      "enUS": "Subtlety",
+      "deDE": "Täuschung",
+      "esES": "Sutileza",
+      "esMX": "Sutileza",
+      "frFR": "Finesse",
+      "itIT": "Scaltrezza",
+      "koKR": "잠행",
+      "ptBR": "Subterfúgio",
+      "ruRU": "Скрытность",
+      "zhCN": "敏锐",
+      "zhTW": "敏銳"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "token": "PRIEST",
+   "name": {
+    "enUS": "Priest",
+    "deDE": "Priester",
+    "esES": "Sacerdote",
+    "esMX": "Sacerdote",
+    "frFR": "Prêtre",
+    "itIT": "Sacerdote",
+    "koKR": "사제",
+    "ptBR": "Sacerdote",
+    "ruRU": "Жрец",
+    "zhCN": "牧师",
+    "zhTW": "牧師"
+   },
+   "specializations": [
+    {
+     "id": 256,
+     "index": 1,
+     "name": {
+      "enUS": "Discipline",
+      "deDE": "Disziplin",
+      "esES": "Disciplina",
+      "esMX": "Disciplina",
+      "frFR": "Discipline",
+      "itIT": "Disciplina",
+      "koKR": "수양",
+      "ptBR": "Disciplina",
+      "ruRU": "Послушание",
+      "zhCN": "戒律",
+      "zhTW": "戒律"
+     },
+     "role": 1
+    },
+    {
+     "id": 257,
+     "index": 2,
+     "name": {
+      "enUS": "Holy",
+      "deDE": "Heilig",
+      "esES": "Sagrado",
+      "esMX": "Sagrado",
+      "frFR": "Sacré",
+      "itIT": "Sacro",
+      "koKR": "신성",
+      "ptBR": "Sagrado",
+      "ruRU": "Свет",
+      "zhCN": "神圣",
+      "zhTW": "神聖"
+     },
+     "role": 1
+    },
+    {
+     "id": 258,
+     "index": 3,
+     "name": {
+      "enUS": "Shadow",
+      "deDE": "Schatten",
+      "esES": "Sombra",
+      "esMX": "Sombra",
+      "frFR": "Ombre",
+      "itIT": "Ombra",
+      "koKR": "암흑",
+      "ptBR": "Sombra",
+      "ruRU": "Тьма",
+      "zhCN": "暗影",
+      "zhTW": "暗影"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "token": "DEATHKNIGHT",
+   "name": {
+    "enUS": "Death Knight",
+    "deDE": "Todesritter",
+    "esES": "Caballero de la Muerte",
+    "esMX": "Caballero de la Muerte",
+    "frFR": "Chevalier de la mort",
+    "itIT": "Cavaliere della Morte",
+    "koKR": "죽음의 기사",
+    "ptBR": "Cavaleiro da Morte",
+    "ruRU": "Рыцарь смерти",
+    "zhCN": "死亡骑士",
+    "zhTW": "死亡騎士"
+   },
+   "specializations": [
+    {
+     "id": 250,
+     "index": 1,
+     "name": {
+      "enUS": "Blood",
+      "deDE": "Blut",
+      "esES": "Sangre",
+      "esMX": "Sangre",
+      "frFR": "Sang",
+      "itIT": "Sangue",
+      "koKR": "혈기",
+      "ptBR": "Sangue",
+      "ruRU": "Кровь",
+      "zhCN": "鲜血",
+      "zhTW": "血魄"
+     },
+     "role": 0
+    },
+    {
+     "id": 251,
+     "index": 2,
+     "name": {
+      "enUS": "Frost",
+      "deDE": "Frost",
+      "esES": "Escarcha",
+      "esMX": "Escarcha",
+      "frFR": "Givre",
+      "itIT": "Gelo",
+      "koKR": "냉기",
+      "ptBR": "Gélido",
+      "ruRU": "Лед",
+      "zhCN": "冰霜",
+      "zhTW": "冰霜"
+     },
+     "role": 2
+    },
+    {
+     "id": 252,
+     "index": 3,
+     "name": {
+      "enUS": "Unholy",
+      "deDE": "Unheilig",
+      "esES": "Profano",
+      "esMX": "Profano",
+      "frFR": "Impie",
+      "itIT": "Empietà",
+      "koKR": "부정",
+      "ptBR": "Profano",
+      "ruRU": "Нечестивость",
+      "zhCN": "邪恶",
+      "zhTW": "穢邪"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "token": "SHAMAN",
+   "name": {
+    "enUS": "Shaman",
+    "deDE": "Schamane",
+    "esES": "Chamán",
+    "esMX": "Chamán",
+    "frFR": "Chaman",
+    "itIT": "Sciamano",
+    "koKR": "주술사",
+    "ptBR": "Xamã",
+    "ruRU": "Шаман",
+    "zhCN": "萨满祭司",
+    "zhTW": "薩滿"
+   },
+   "specializations": [
+    {
+     "id": 262,
+     "index": 1,
+     "name": {
+      "enUS": "Elemental",
+      "deDE": "Elementar",
+      "esES": "Elemental",
+      "esMX": "Elemental",
+      "frFR": "Élémentaire",
+      "itIT": "Elementale",
+      "koKR": "정기",
+      "ptBR": "Elemental",
+      "ruRU": "Стихии",
+      "zhCN": "元素",
+      "zhTW": "元素"
+     },
+     "role": 2
+    },
+    {
+     "id": 263,
+     "index": 2,
+     "name": {
+      "enUS": "Enhancement",
+      "deDE": "Verstärkung",
+      "esES": "Mejora",
+      "esMX": "Mejora",
+      "frFR": "Amélioration",
+      "itIT": "Potenziamento",
+      "koKR": "고양",
+      "ptBR": "Aperfeiçoamento",
+      "ruRU": "Совершенствование",
+      "zhCN": "增强",
+      "zhTW": "增強"
+     },
+     "role": 2
+    },
+    {
+     "id": 264,
+     "index": 3,
+     "name": {
+      "enUS": "Restoration",
+      "deDE": "Wiederherstellung",
+      "esES": "Restauración",
+      "esMX": "Restauración",
+      "frFR": "Restauration",
+      "itIT": "Rigenerazione",
+      "koKR": "복원",
+      "ptBR": "Restauração",
+      "ruRU": "Исцеление",
+      "zhCN": "恢复",
+      "zhTW": "恢復"
+     },
+     "role": 1
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "token": "MAGE",
+   "name": {
+    "enUS": "Mage",
+    "deDE": "Magier",
+    "esES": "Mago",
+    "esMX": "Mago",
+    "frFR": "Mage",
+    "itIT": "Mago",
+    "koKR": "마법사",
+    "ptBR": "Mago",
+    "ruRU": "Маг",
+    "zhCN": "法师",
+    "zhTW": "法師"
+   },
+   "specializations": [
+    {
+     "id": 62,
+     "index": 1,
+     "name": {
+      "enUS": "Arcane",
+      "deDE": "Arkan",
+      "esES": "Arcano",
+      "esMX": "Arcano",
+      "frFR": "Arcanes",
+      "itIT": "Arcano",
+      "koKR": "비전",
+      "ptBR": "Arcano",
+      "ruRU": "Тайная магия",
+      "zhCN": "奥术",
+      "zhTW": "秘法"
+     },
+     "role": 2
+    },
+    {
+     "id": 63,
+     "index": 2,
+     "name": {
+      "enUS": "Fire",
+      "deDE": "Feuer",
+      "esES": "Fuego",
+      "esMX": "Fuego",
+      "frFR": "Feu",
+      "itIT": "Fuoco",
+      "koKR": "화염",
+      "ptBR": "Fogo",
+      "ruRU": "Огонь",
+      "zhCN": "火焰",
+      "zhTW": "火焰"
+     },
+     "role": 2
+    },
+    {
+     "id": 64,
+     "index": 3,
+     "name": {
+      "enUS": "Frost",
+      "deDE": "Frost",
+      "esES": "Escarcha",
+      "esMX": "Escarcha",
+      "frFR": "Givre",
+      "itIT": "Gelo",
+      "koKR": "냉기",
+      "ptBR": "Gélido",
+      "ruRU": "Лед",
+      "zhCN": "冰霜",
+      "zhTW": "冰霜"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "token": "WARLOCK",
+   "name": {
+    "enUS": "Warlock",
+    "deDE": "Hexenmeister",
+    "esES": "Brujo",
+    "esMX": "Brujo",
+    "frFR": "Démoniste",
+    "itIT": "Stregone",
+    "koKR": "흑마법사",
+    "ptBR": "Bruxo",
+    "ruRU": "Чернокнижник",
+    "zhCN": "术士",
+    "zhTW": "術士"
+   },
+   "specializations": [
+    {
+     "id": 265,
+     "index": 1,
+     "name": {
+      "enUS": "Affliction",
+      "deDE": "Gebrechen",
+      "esES": "Aflicción",
+      "esMX": "Aflicción",
+      "frFR": "Affliction",
+      "itIT": "Afflizione",
+      "koKR": "고통",
+      "ptBR": "Suplício",
+      "ruRU": "Колдовство",
+      "zhCN": "痛苦",
+      "zhTW": "痛苦"
+     },
+     "role": 2
+    },
+    {
+     "id": 266,
+     "index": 2,
+     "name": {
+      "enUS": "Demonology",
+      "deDE": "Dämonologie",
+      "esES": "Demonología",
+      "esMX": "Demonología",
+      "frFR": "Démonologie",
+      "itIT": "Demonologia",
+      "koKR": "악마",
+      "ptBR": "Demonologia",
+      "ruRU": "Демонология",
+      "zhCN": "恶魔学识",
+      "zhTW": "惡魔學識"
+     },
+     "role": 2
+    },
+    {
+     "id": 267,
+     "index": 3,
+     "name": {
+      "enUS": "Destruction",
+      "deDE": "Zerstörung",
+      "esES": "Destrucción",
+      "esMX": "Destrucción",
+      "frFR": "Destruction",
+      "itIT": "Distruzione",
+      "koKR": "파괴",
+      "ptBR": "Destruição",
+      "ruRU": "Разрушение",
+      "zhCN": "毁灭",
+      "zhTW": "毀滅"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "token": "MONK",
+   "name": {
+    "enUS": "Monk",
+    "deDE": "Mönch",
+    "esES": "Monje",
+    "esMX": "Monje",
+    "frFR": "Moine",
+    "itIT": "Monaco",
+    "koKR": "수도사",
+    "ptBR": "Monge",
+    "ruRU": "Монах",
+    "zhCN": "武僧",
+    "zhTW": "武僧"
+   },
+   "specializations": [
+    {
+     "id": 268,
+     "index": 1,
+     "name": {
+      "enUS": "Brewmaster",
+      "deDE": "Braumeister",
+      "esES": "Maestro cervecero",
+      "esMX": "Maestro cervecero",
+      "frFR": "Maître brasseur",
+      "itIT": "Mastro Birraio",
+      "koKR": "양조",
+      "ptBR": "Mestre Cervejeiro",
+      "ruRU": "Хмелевар",
+      "zhCN": "酒仙",
+      "zhTW": "釀酒"
+     },
+     "role": 0
+    },
+    {
+     "id": 270,
+     "index": 2,
+     "name": {
+      "enUS": "Mistweaver",
+      "deDE": "Nebelwirker",
+      "esES": "Tejedor de niebla",
+      "esMX": "Tejedor de niebla",
+      "frFR": "Tisse-brume",
+      "itIT": "Misticismo",
+      "koKR": "운무",
+      "ptBR": "Tecelão da Névoa",
+      "ruRU": "Ткач туманов",
+      "zhCN": "织雾",
+      "zhTW": "織霧"
+     },
+     "role": 1
+    },
+    {
+     "id": 269,
+     "index": 3,
+     "name": {
+      "enUS": "Windwalker",
+      "deDE": "Windläufer",
+      "esES": "Viajero del viento",
+      "esMX": "Viajero del viento",
+      "frFR": "Marche-vent",
+      "itIT": "Impeto",
+      "koKR": "풍운",
+      "ptBR": "Andarilho do Vento",
+      "ruRU": "Танцующий с ветром",
+      "zhCN": "踏风",
+      "zhTW": "御風"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "token": "DRUID",
+   "name": {
+    "enUS": "Druid",
+    "deDE": "Druide",
+    "esES": "Druida",
+    "esMX": "Druida",
+    "frFR": "Druide",
+    "itIT": "Druido",
+    "koKR": "드루이드",
+    "ptBR": "Druida",
+    "ruRU": "Друид",
+    "zhCN": "德鲁伊",
+    "zhTW": "德魯伊"
+   },
+   "specializations": [
+    {
+     "id": 102,
+     "index": 1,
+     "name": {
+      "enUS": "Balance",
+      "deDE": "Gleichgewicht",
+      "esES": "Equilibrio",
+      "esMX": "Equilibrio",
+      "frFR": "Équilibre",
+      "itIT": "Equilibrio",
+      "koKR": "조화",
+      "ptBR": "Equilíbrio",
+      "ruRU": "Баланс",
+      "zhCN": "平衡",
+      "zhTW": "平衡"
+     },
+     "role": 2
+    },
+    {
+     "id": 103,
+     "index": 2,
+     "name": {
+      "enUS": "Feral",
+      "deDE": "Wildheit",
+      "esES": "Feral",
+      "esMX": "Feral",
+      "frFR": "Farouche",
+      "itIT": "Aggressore Ferino",
+      "koKR": "야성",
+      "ptBR": "Feral",
+      "ruRU": "Сила зверя",
+      "zhCN": "野性",
+      "zhTW": "野性戰鬥"
+     },
+     "role": 2
+    },
+    {
+     "id": 104,
+     "index": 3,
+     "name": {
+      "enUS": "Guardian",
+      "deDE": "Wächter",
+      "esES": "Guardián",
+      "esMX": "Guardián",
+      "frFR": "Gardien",
+      "itIT": "Guardiano Ferino",
+      "koKR": "수호",
+      "ptBR": "Guardião",
+      "ruRU": "Страж",
+      "zhCN": "守护",
+      "zhTW": "守護者"
+     },
+     "role": 0
+    },
+    {
+     "id": 105,
+     "index": 4,
+     "name": {
+      "enUS": "Restoration",
+      "deDE": "Wiederherstellung",
+      "esES": "Restauración",
+      "esMX": "Restauración",
+      "frFR": "Restauration",
+      "itIT": "Rigenerazione",
+      "koKR": "회복",
+      "ptBR": "Restauração",
+      "ruRU": "Исцеление",
+      "zhCN": "恢复",
+      "zhTW": "恢復"
+     },
+     "role": 1
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "token": "DEMONHUNTER",
+   "name": {
+    "enUS": "Demon Hunter",
+    "deDE": "Dämonenjäger",
+    "esES": "Cazador de demonios",
+    "esMX": "Cazador de demonios",
+    "frFR": "Chasseur de démons",
+    "itIT": "Cacciatore di Demoni",
+    "koKR": "악마사냥꾼",
+    "ptBR": "Caçador de Demônios",
+    "ruRU": "Охотник на демонов",
+    "zhCN": "恶魔猎手",
+    "zhTW": "惡魔獵人"
+   },
+   "specializations": [
+    {
+     "id": 577,
+     "index": 1,
+     "name": {
+      "enUS": "Havoc",
+      "deDE": "Verwüstung",
+      "esES": "Devastación",
+      "esMX": "Caos",
+      "frFR": "Dévastation",
+      "itIT": "Rovina",
+      "koKR": "파멸",
+      "ptBR": "Devastação",
+      "ruRU": "Истребление",
+      "zhCN": "浩劫",
+      "zhTW": "災虐"
+     },
+     "role": 2
+    },
+    {
+     "id": 581,
+     "index": 2,
+     "name": {
+      "enUS": "Vengeance",
+      "deDE": "Rachsucht",
+      "esES": "Venganza",
+      "esMX": "Venganza",
+      "frFR": "Vengeance",
+      "itIT": "Vendetta",
+      "koKR": "복수",
+      "ptBR": "Vingança",
+      "ruRU": "Месть",
+      "zhCN": "复仇",
+      "zhTW": "復仇"
+     },
+     "role": 0
+    },
+    {
+     "id": 1480,
+     "index": 3,
+     "name": {
+      "enUS": "Devourer",
+      "deDE": "Verschlinger",
+      "esES": "Devorador",
+      "esMX": "Devoración",
+      "frFR": "Dévoration",
+      "itIT": "Divoratore",
+      "koKR": "포식",
+      "ptBR": "Devorador",
+      "ruRU": "Пожиратель",
+      "zhCN": "噬灭",
+      "zhTW": "噬滅"
+     },
+     "role": 2
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "token": "EVOKER",
+   "name": {
+    "enUS": "Evoker",
+    "deDE": "Rufer",
+    "esES": "Evocador",
+    "esMX": "Evocador",
+    "frFR": "Évocateur",
+    "itIT": "Evocatore",
+    "koKR": "기원사",
+    "ptBR": "Conjurante",
+    "ruRU": "Пробудитель",
+    "zhCN": "唤魔师",
+    "zhTW": "喚能師"
+   },
+   "specializations": [
+    {
+     "id": 1467,
+     "index": 1,
+     "name": {
+      "enUS": "Devastation",
+      "deDE": "Verheerung",
+      "esES": "Devastación",
+      "esMX": "Devastación",
+      "frFR": "Dévastation",
+      "itIT": "Devastazione",
+      "koKR": "황폐",
+      "ptBR": "Devastação",
+      "ruRU": "Опустошитель",
+      "zhCN": "湮灭",
+      "zhTW": "破滅"
+     },
+     "role": 2
+    },
+    {
+     "id": 1468,
+     "index": 2,
+     "name": {
+      "enUS": "Preservation",
+      "deDE": "Bewahrung",
+      "esES": "Preservación",
+      "esMX": "Preservación",
+      "frFR": "Préservation",
+      "itIT": "Conservazione",
+      "koKR": "보존",
+      "ptBR": "Preservação",
+      "ruRU": "Хранитель",
+      "zhCN": "恩护",
+      "zhTW": "護存"
+     },
+     "role": 1
+    },
+    {
+     "id": 1473,
+     "index": 3,
+     "name": {
+      "enUS": "Augmentation",
+      "deDE": "Verstärkung",
+      "esES": "Aumento",
+      "esMX": "Aumento",
+      "frFR": "Augmentation",
+      "itIT": "Fortificazione",
+      "koKR": "증강",
+      "ptBR": "Aprimoramento",
+      "ruRU": "Насыщатель",
+      "zhCN": "增辉",
+      "zhTW": "強化"
+     },
+     "role": 2
+    }
+   ]
+  }
+ ]
+}

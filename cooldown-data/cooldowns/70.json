@@ -1,0 +1,865 @@
+{
+ "build": "12.1.7.71263",
+ "iconColumns": 8,
+ "iconSize": 48,
+ "sets": [
+  {
+   "id": 901,
+   "conditionId": 0,
+   "cooldowns": [
+    {
+     "id": 84561,
+     "spellId": 85256,
+     "category": 0,
+     "order": 0,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      383328
+     ],
+     "icon": 0
+    },
+    {
+     "id": 85885,
+     "spellId": 53385,
+     "category": 0,
+     "order": 1,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 1
+    },
+    {
+     "id": 19397,
+     "spellId": 20271,
+     "category": 0,
+     "order": 2,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 2
+    },
+    {
+     "id": 19389,
+     "spellId": 35395,
+     "category": 0,
+     "order": 3,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      407480
+     ],
+     "icon": 3
+    },
+    {
+     "id": 19393,
+     "spellId": 184575,
+     "category": 0,
+     "order": 4,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 4
+    },
+    {
+     "id": 19400,
+     "spellId": 255937,
+     "category": 0,
+     "order": 5,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 5
+    },
+    {
+     "id": 19391,
+     "spellId": 343527,
+     "category": 0,
+     "order": 6,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      1260251
+     ],
+     "icon": 6
+    },
+    {
+     "id": 19392,
+     "spellId": 375576,
+     "category": 0,
+     "order": 7,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 7
+    },
+    {
+     "id": 19405,
+     "spellId": 31884,
+     "category": 0,
+     "order": 8,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      454351
+     ],
+     "icon": 8
+    },
+    {
+     "id": 19387,
+     "spellId": 445206,
+     "category": 3,
+     "order": 9,
+     "flags": 2,
+     "conditionId": 136885,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 9
+    },
+    {
+     "id": 52094,
+     "spellId": 343527,
+     "category": 3,
+     "order": 10,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      1260251
+     ],
+     "icon": 6
+    },
+    {
+     "id": 19385,
+     "spellId": 431536,
+     "category": 3,
+     "order": 11,
+     "flags": 0,
+     "conditionId": 136870,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 10
+    },
+    {
+     "id": 68547,
+     "spellId": 432929,
+     "category": 3,
+     "order": 12,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      198034
+     ],
+     "icon": 11
+    },
+    {
+     "id": 68661,
+     "spellId": 31884,
+     "category": 3,
+     "order": 13,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      454351
+     ],
+     "icon": 8
+    },
+    {
+     "id": 69174,
+     "spellId": 384027,
+     "category": 3,
+     "order": 14,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      1266308
+     ],
+     "icon": 12
+    },
+    {
+     "id": 148597,
+     "spellId": 404542,
+     "category": 3,
+     "order": 15,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      1226662
+     ],
+     "icon": 13
+    },
+    {
+     "id": 19407,
+     "spellId": 190784,
+     "category": 1,
+     "order": 16,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      221885,
+      221883,
+      221886,
+      221887,
+      254471,
+      254472,
+      254473,
+      254474,
+      276111,
+      276112,
+      294133,
+      363608,
+      453804
+     ],
+     "icon": 14
+    },
+    {
+     "id": 19410,
+     "spellId": 403876,
+     "category": 1,
+     "order": 17,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 15
+    },
+    {
+     "id": 19412,
+     "spellId": 96231,
+     "category": 1,
+     "order": 18,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 16
+    },
+    {
+     "id": 19409,
+     "spellId": 853,
+     "category": 1,
+     "order": 19,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 17
+    },
+    {
+     "id": 22242,
+     "spellId": 115750,
+     "category": 1,
+     "order": 20,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 18
+    },
+    {
+     "id": 22245,
+     "spellId": 213644,
+     "category": 1,
+     "order": 21,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 19
+    },
+    {
+     "id": 22391,
+     "spellId": 10326,
+     "category": 1,
+     "order": 22,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 20
+    },
+    {
+     "id": 19411,
+     "spellId": 642,
+     "category": 1,
+     "order": 23,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 21
+    },
+    {
+     "id": 22360,
+     "spellId": 633,
+     "category": 1,
+     "order": 24,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 22
+    },
+    {
+     "id": 22390,
+     "spellId": 1044,
+     "category": 1,
+     "order": 25,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 23
+    },
+    {
+     "id": 22361,
+     "spellId": 6940,
+     "category": 1,
+     "order": 26,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 24
+    },
+    {
+     "id": 19427,
+     "spellId": 1022,
+     "category": 1,
+     "order": 27,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 25
+    },
+    {
+     "id": 19408,
+     "spellId": 204018,
+     "category": 1,
+     "order": 28,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 26
+    },
+    {
+     "id": 22359,
+     "spellId": 210256,
+     "category": 1,
+     "order": 29,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 27
+    },
+    {
+     "id": 46302,
+     "spellId": 391054,
+     "category": 1,
+     "order": 30,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 28
+    },
+    {
+     "id": 111053,
+     "spellId": 406064,
+     "category": 2,
+     "order": 31,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      406086
+     ],
+     "icon": 29
+    },
+    {
+     "id": 92838,
+     "spellId": 1022,
+     "category": 2,
+     "order": 32,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 25
+    },
+    {
+     "id": 92841,
+     "spellId": 1044,
+     "category": 2,
+     "order": 33,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 23
+    },
+    {
+     "id": 92843,
+     "spellId": 210256,
+     "category": 2,
+     "order": 34,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 27
+    },
+    {
+     "id": 109337,
+     "spellId": 387170,
+     "category": 2,
+     "order": 35,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      387178
+     ],
+     "icon": 30
+    },
+    {
+     "id": 85121,
+     "spellId": 326732,
+     "category": 2,
+     "order": 36,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      326733
+     ],
+     "icon": 31
+    },
+    {
+     "id": 110614,
+     "spellId": 431377,
+     "category": 2,
+     "order": 37,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      431380
+     ],
+     "icon": 32
+    },
+    {
+     "id": 92837,
+     "spellId": 403876,
+     "category": 2,
+     "order": 38,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 15
+    },
+    {
+     "id": 111050,
+     "spellId": 408459,
+     "category": 2,
+     "order": 39,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      408458
+     ],
+     "icon": 33
+    },
+    {
+     "id": 92839,
+     "spellId": 642,
+     "category": 2,
+     "order": 40,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 21
+    },
+    {
+     "id": 92840,
+     "spellId": 190784,
+     "category": 2,
+     "order": 41,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      221883,
+      221885,
+      221886,
+      221887,
+      254471,
+      254472,
+      254473,
+      254474,
+      276111,
+      276112,
+      294133,
+      363608,
+      453804
+     ],
+     "icon": 14
+    },
+    {
+     "id": 109208,
+     "spellId": 383344,
+     "category": 2,
+     "order": 42,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      383346
+     ],
+     "icon": 34
+    },
+    {
+     "id": 109294,
+     "spellId": 231663,
+     "category": 2,
+     "order": 43,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      197277
+     ],
+     "icon": 2
+    },
+    {
+     "id": 109571,
+     "spellId": 406157,
+     "category": 2,
+     "order": 44,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      1253174
+     ],
+     "icon": 35
+    },
+    {
+     "id": 19384,
+     "spellId": 433674,
+     "category": 2,
+     "order": 45,
+     "flags": 0,
+     "conditionId": 136886,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 36
+    },
+    {
+     "id": 111051,
+     "spellId": 402912,
+     "category": 2,
+     "order": 46,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      402916
+     ],
+     "icon": 37
+    },
+    {
+     "id": 85162,
+     "spellId": 407067,
+     "category": 2,
+     "order": 47,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      407065
+     ],
+     "icon": 38
+    },
+    {
+     "id": 109251,
+     "spellId": 431730,
+     "category": 2,
+     "order": 48,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      461867
+     ],
+     "icon": 39
+    },
+    {
+     "id": 110223,
+     "spellId": 432977,
+     "category": 2,
+     "order": 49,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      433671
+     ],
+     "icon": 40
+    },
+    {
+     "id": 110138,
+     "spellId": 382536,
+     "category": 2,
+     "order": 50,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      382538
+     ],
+     "icon": 41
+    },
+    {
+     "id": 96973,
+     "spellId": 1261562,
+     "category": 2,
+     "order": 51,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      184662
+     ],
+     "icon": 42
+    },
+    {
+     "id": 110657,
+     "spellId": 431413,
+     "category": 2,
+     "order": 52,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      431414
+     ],
+     "icon": 43
+    },
+    {
+     "id": 109713,
+     "spellId": 432626,
+     "category": 2,
+     "order": 53,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      432629
+     ],
+     "icon": 2
+    },
+    {
+     "id": 110436,
+     "spellId": 255937,
+     "category": 2,
+     "order": 54,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      403695
+     ],
+     "icon": 5
+    },
+    {
+     "id": 111054,
+     "spellId": 431406,
+     "category": 2,
+     "order": 55,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      431752
+     ],
+     "icon": 44
+    },
+    {
+     "id": 187976,
+     "spellId": 403495,
+     "category": 2,
+     "order": 56,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      408383
+     ],
+     "icon": 45
+    },
+    {
+     "id": 188035,
+     "spellId": 384027,
+     "category": 2,
+     "order": 57,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      1266308
+     ],
+     "icon": 12
+    },
+    {
+     "id": 188095,
+     "spellId": 403495,
+     "category": 2,
+     "order": 58,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      20271,
+      24275
+     ],
+     "icon": 45
+    },
+    {
+     "id": 198804,
+     "spellId": 1306162,
+     "category": 2,
+     "order": 59,
+     "flags": 2,
+     "conditionId": 163734,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      1310461,
+      1306161
+     ],
+     "icon": 46
+    },
+    {
+     "id": 198805,
+     "spellId": 1305230,
+     "category": 2,
+     "order": 60,
+     "flags": 2,
+     "conditionId": 163735,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [],
+     "icon": 47
+    },
+    {
+     "id": 198816,
+     "spellId": 406646,
+     "category": 2,
+     "order": 61,
+     "flags": 0,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      406648
+     ],
+     "icon": 48
+    },
+    {
+     "id": 198978,
+     "spellId": 427445,
+     "category": 2,
+     "order": 62,
+     "flags": 2,
+     "conditionId": 0,
+     "spellCategoryId": 0,
+     "equipSlot": 0,
+     "linkedSpellIds": [
+      427441
+     ],
+     "icon": 49
+    }
+   ]
+  }
+ ]
+}
